@@ -14,5 +14,8 @@ import matplotlib as plt
 
 `df.columnName.value_Counts()` gives frequency distribution for categorical variables
 
-`df.ApplicantIncome.hist(bins=50)` TO plot a histogram
+`df.ApplicantIncome.hist(bins=50)` To plot a histogram
 
+`df.boxplot(column='var1', by = 'var2')` To generate a box plot for var1 by var2
+
+**Pivot Tables**
