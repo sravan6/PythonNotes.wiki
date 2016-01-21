@@ -6,6 +6,7 @@
 
 **Loops**: for i in [Python Iterable]:
   expression(i)
+for i in range(1,N+1):
 
 **Conditions**:
 if [condition]:
